@@ -26,7 +26,7 @@ These goals are near-term and serve to get development moving along:
 ##Misc. Project Goals##
 ***
 
-These are goals that really aren't in the focus of the project, but need to be done eventually.
+These are goals that really aren't the focus of the project, but need to be done eventually.
 
 * Once GBE has been integrated, emulate the GB Printer.
 * Once GBE has been integrated, emulate the GB Serial Link Cable via networking (locally and online).
