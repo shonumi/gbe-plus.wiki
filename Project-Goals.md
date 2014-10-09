@@ -21,7 +21,7 @@ These goals are near-term and serve to get development moving along:
 - [ ] Add more interrupts (Joypad, V-Count).
 - [ ] Create more homebrew hardware tests, verify results in GBE+ and on real GBA units.
 - [ ] Improve current LCD BG0 handling (optimize it, account for different palettes).
-- [ ] Get **some** commercial game to boot to some extent (_Deadline : October 15, 2014_).
+- [x] Get **some** commercial game to boot to some extent (_Deadline : October 15, 2014_).
 
 ##Misc. Project Goals##
 ***
