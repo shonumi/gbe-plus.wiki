@@ -17,10 +17,10 @@ GBE aims to be a portable, complete GBA emulator, that relies chiefly on SDL and
 
 These goals are near-term and serve to get development moving along:
 
-- [ ] Finish ARM/THUMB implementations of the GBA's ARM7 ISA.
+- [x] Finish ARM/THUMB implementations of the GBA's ARM7 ISA.
 - [ ] Add more interrupts (Joypad, V-Count).
 - [ ] Create more homebrew hardware tests, verify results in GBE+ and on real GBA units.
-- [ ] Improve current LCD BG0 handling (optimize it, account for different palettes).
+- [x] Improve current LCD BG0 handling (optimize it, account for different palettes).
 - [x] Get **some** commercial game to boot to some extent (_Deadline : October 15, 2014_).
 
 ##Misc. Project Goals##
