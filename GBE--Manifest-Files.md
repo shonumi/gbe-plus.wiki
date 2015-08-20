@@ -25,14 +25,14 @@ That's not very descriptive, and it's hard for most people to remember. Manifest
 
 4 and 5 are extensions and are currently not working, so set them both to zero. In the future, GBE+ will automatically generate these files. Users can always edit the manifest files themselves. A working manifest file would look something like this:
 
-`#Comments look like this`
-`#Font stuff below, pulling data from our Font folder, these are sprites btw`
-`#The CGFX folder is in the same directory as the GBE+ executable`
-`[07507J05X04T05X07J07503-:'CGFX\Font\X.bmp':1:0:0]`
-`[07X07507507X07507507503-:'CGFX\Font\R.bmp':1:0:0]`
-`[05X07506-05X04507505X03-:'CGFX\Font\S.bmp':1:0:0]`
-` `
-`#You can even divide up graphics into your own categories for easier editing!`
-`#Imagine we're loading Mario sprites or something here`
-`[10102128173--1312123211:'CGFX\Mario\M_1.bmp':1:0:0]`
-`[101053232223--333123211:'CGFX\Mario\M_2.bmp':1:0:0]`
+    #Comments look like this
+    #Font stuff below, pulling data from our Font folder, these are sprites btw
+    #The CGFX folder is in the same directory as the GBE+ executable
+    [07507J05X04T05X07J07503-:'CGFX\Font\X.bmp':1:0:0]
+    [07X07507507X07507507503-:'CGFX\Font\R.bmp':1:0:0]
+    [05X07506-05X04507505X03-:'CGFX\Font\S.bmp':1:0:0]
+ 
+    #You can even divide up graphics into your own categories for easier editing!
+    #Imagine we're loading Mario sprites or something here
+    [10102128173--1312123211:'CGFX\Mario\M_1.bmp':1:0:0]
+    [101053232223--333123211:'CGFX\Mario\M_2.bmp':1:0:0]
