@@ -11,7 +11,7 @@ could end up having a complex hash like this:
 
 `0630_07507J05X04T05X07J07503-`
 
-That's not very descriptive, and it's hard for most people to remember. Manifests allow GBE+ to associate that hash with a simpler name like "X_FONT.BMP" or whatever they want, as long as that name points to a valid image file. The format of manifest files is simple. Each entry is enclosed in brackets (**[ ]**), and each parameter is separated by a colon (**:**). Each entry has 5 parameters which are described below.
+That's not very descriptive, and it's hard for most people to remember. Manifests allow GBE+ to associate that hash with a simpler name like "X_FONT.BMP" or whatever users want, as long as that name points to a valid image file. The format of manifest files is simple. Each entry is enclosed in brackets (**[ ]**), and each parameter is separated by a colon (**:**). Each entry has 5 parameters which are described below.
 
 1. **GBE+ hash** - This is the hash GBE+ computes (obtained while dumping graphics), such as "0630_07507J05X04T05X07J07503-"
 
