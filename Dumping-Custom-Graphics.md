@@ -52,8 +52,13 @@ Manifest files can be edited manually however. See the [wiki page](https://githu
 Here is a run-down of how to get started quickly:
 
 1) Make sure the paths for the Dump BG, Dump OBJ, and CGFX Manifest are correct. Make sure CGFX Manifest points to a blank file.
+
 2) Run a game. Go to **Advanced -> Custom Graphics...**
+
 3) Check **Use advanced menu**
+
 4) Go to Layers tab. Click to dump.
+
 5) Close Custom Graphics windows. Continue playing and return to **Advanced -> Custom Graphics...** when you want to dump something else.
+
 6) Eventually read the rest of this wiki...
