@@ -5,6 +5,8 @@
 
 Once the graphics have been dumped/ripped, the next step is to edit them. Locate the files you have recently dumped (in GBE+ data folder) and open them in an image editor of your choice. Decide on what scale you want, e.g. 1x for 1:1 replacements or something like 3x for HD replacements. Scale the source image appropiately by that factor, then make any change necessary. At this time, GBE+ only supports 24-bit BMPs for dumping and loading. Please make sure the images saved are in the correct format.
 
+For sprites, GBE+ supports a transparency color. By default, this is ugly green (#00FF00) so use that color to make transparent areas. This color can be changed by editing the gbe.ini file.
+
 #Loading Custom Graphics
 
 Before beginning, please make sure the paths for the BG and OBJ dump folders are correct. Go to **Options -> Paths** to check or change any settings. The BG and OBJ dump folders **must always be in GBE+'s data folder.** By default, these two folders are data/Dump/BG and data/Dump/OBJ, but they can be changed, moved or renamed (so long as they remain in the data folder). Make sure the graphics you want to load are in here.
