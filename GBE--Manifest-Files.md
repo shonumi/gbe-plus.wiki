@@ -23,7 +23,7 @@ That's not very descriptive, and it's hard for most people to remember. Manifest
 
 5. **EXT_AUTO_BRIGHT** - Setting this to 1 will let GBE+ automatically correct the brightness of CGFX to match the original game's brightness. **If uncertain, set to 0!**
 
-4 and 5 are extensions and are currently not working, so set them both to zero. In the future, GBE+ will automatically generate these files. Users can always edit the manifest files themselves. A working manifest file would look something like this:
+A working manifest file would look something like this:
 
     #Comments look like this
     #Font stuff below, pulling data from our Font folder, these are sprites btw
