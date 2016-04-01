@@ -45,4 +45,15 @@ Manifest files are necessary for properly loading custom graphics in GBE+. They 
 
 **EXT_AUTO_BRIGHT:** This option is generally only applicable to GBC games. This will force GBE+ to automatically adjust the brightness of this tile based on the game's original colors. With the GBC, many games had "fade in" and "fade out" effects programmed. When EXT_AUTO_BRIGHT is enabled for a tile, GBE+ will try to lighten or darken an image appropiately when this happens in a game. Generally, this can be reserved for things like intro logos or title screen elements. This is an advanced option; if unsure, leave unchecked!
 
-Manifest files can be edited manually however. See the [wiki page](https://github.com/shonumi/gbe-plus/wiki/GBE--Manifest-Files) for more info. 
+Manifest files can be edited manually however. See the [wiki page](https://github.com/shonumi/gbe-plus/wiki/GBE--Manifest-Files) for more info.
+
+#TL;DR
+
+Here is a run-down of how to get started quickly:
+
+1) Make sure the paths for the Dump BG, Dump OBJ, and CGFX Manifest are correct. Make sure CGFX Manifest points to a blank file.
+2) Run a game. Go to **Advanced -> Custom Graphics...**
+3) Check **Use advanced menu**
+4) Go to Layers tab. Click to dump.
+5) Close Custom Graphics windows. Continue playing and return to **Advanced -> Custom Graphics...** when you want to dump something else.
+6) Eventually read the rest of this wiki...
