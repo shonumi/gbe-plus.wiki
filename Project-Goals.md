@@ -7,8 +7,8 @@ GBE aims to be a portable, complete GBA emulator, that relies chiefly on SDL and
 - [ ] Emulate the GBA e-Reader.
 - [ ] Emulate the GBA Serial Link Cable via networking (locally and online).
 - [ ] Emulate the GCN <-> GBA Link Cable (connect to the Dolphin emulator).
-- [ ] Integrate components of the original GBE project to provide GB/GBC emulation.
-- [ ] Create an abstract framework to accommodate GBE integration (and allow future systems to be added easily).
+- [x] Integrate components of the original GBE project to provide GB/GBC emulation.
+- [x] Create an abstract framework to accommodate GBE integration (and allow future systems to be added easily).
 - [ ] Allow Custom Graphics Replacement in GBA games (similar to the original GBE project).
 - [ ] Use OpenGL shaders for post-processing scaling filters (HQx, ScaleX, xBR, xBRz, etc).
 
@@ -31,6 +31,6 @@ These are goals that really aren't the focus of the project, but need to be done
 - [ ] Once GBE has been integrated, emulate the GB Printer.
 - [ ] Once GBE has been integrated, emulate the GB Serial Link Cable via networking (locally and online).
 - [ ] Fix public/private members (most things are public when it's not necessary).
-- [ ] Once GBE has been integrated, implement Custom Graphics Replacement for the GBC (currently experimental even in GBE).
+- [x] Once GBE has been integrated, implement Custom Graphics Replacement for the GBC (currently experimental even in GBE).
 - [ ] Write more homebrew hardware tests (Permanent goal...)
 - [ ] Once GBE+ is usable, play games and have fun (Permanent goal also...)
