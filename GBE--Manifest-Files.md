@@ -15,7 +15,7 @@ That's not very descriptive, and it's hard for most people to remember. Manifest
 
 1. **GBE+ hash** - This is the hash GBE+ computes (obtained while dumping graphics), such as "0630_07507J05X04T05X07J07503-"
 
-2. **Image file name** - This is the file name for the image associated with the above hash. Use a path relative to the GBE+ executable. **Enclose path in single-quotes!**
+2. **Image file name** - This is the file name for the image associated with the above hash. Use a path relative to GBE+'s _data folder_. **Enclose path in single-quotes!**
 
 3. **Image type** - This determines what type of image the file represents. 1 = DMG Sprite, 2 = GBC Sprite, 10 = DMG Background Tile, 20 = GBC Background Tile.
 
