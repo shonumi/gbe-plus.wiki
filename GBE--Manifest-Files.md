@@ -1,7 +1,7 @@
 ## GB Enhanced+ Manifests
 ***
 
-Manifests describe what files GBE+ needs to load when using with Custom Graphics (**CGFX**). The manifest basically acts like a detailed list, pointing the emulator to the correct images. Entries within the manifest may also provide additional information on how to process the images. The primary advantage of manifests is that it reduces the time it takes for GBE+ to search for the correct CGFX assets and it gives users greater flexibility for their projects.
+Manifests describe what files GBE+ needs to load when using Custom Graphics (**CGFX**). The manifest basically acts like a detailed list, pointing the emulator to the correct images. Entries within the manifest may also provide additional information on how to process the images. The primary advantage of manifests is that it reduces the time it takes for GBE+ to search for the correct CGFX assets and it gives users greater flexibility for their projects.
 
 Manifests allow the user to associate a hash with any file name they want. Even a relatively simple looking tile like this:
 
