@@ -27,7 +27,7 @@ A working manifest file would look something like this:
 
     #Comments look like this
     #Font stuff below, pulling data from our Font folder, these are sprites btw
-    #The CGFX folder is in the same directory as the GBE+ executable
+    #The CGFX folder is in GBE+'s "data" folder
     [07507J05X04T05X07J07503-:'CGFX\Font\X.bmp':1:0:0]
     [07X07507507X07507507503-:'CGFX\Font\R.bmp':1:0:0]
     [05X07506-05X04507505X03-:'CGFX\Font\S.bmp':1:0:0]
