@@ -27,9 +27,19 @@ Here is an explanation of the options:
 
 The automatic options only require users to check the boxes, close the Custom Graphics dialog, and run the game. This is generally not the recommended way to dump graphics because a lot of graphics can be dumped at once. This makes editing things quite hard in some cases. A better approach is to dump only a few graphics at a time manually. There are tabs specifically for dumping BG and OBJ tiles. Clicking on one of the tiles will dump it. For even greater control over dumping graphics, the Layers tab provides a better interface.
 
-![](http://i.imgur.com/UgUFxDd.png)
+![](http://i.imgur.com/enQaEoT.png)
 
 This is the recommended method of dumping graphics due to its ease of use. Here, users can switch between the Game Boy's Background, OBJ, and Window layers. The present screen will be displayed. Use the mouse to hover over a specific tile. A magnified version will appear on the right along with detailed data about the tile itself. Clicking here will dump the tile.
+
+# Dumping Meta-tiles
+
+![](http://i.imgur.com/rXQb05Z.png)
+
+Meta-tiles offer users a way to dump a section of the screen all at once, then save the results as a single image. Take, for example, the POKEMON logo from Pokemon Red. The logo itself is just short of 100 8x8 background tiles. Normally, it would take many people hours to dump each tile and edit them by hand. As a convenience, GBE+ will let users save that logo as a single bitmap file which can be edited and loaded later.
+
+To create a meta-tile, simply go to the Layers tab and go to **Dump Selection**. In this area are parameters to control which section will be dumped. The X and Y boxes determine where the on-screen selection will begin. The W and H boxes determine the dimensions of the selection. The selection will automatically highlight which area is going to be dumped. Additionally, **EXT_VRAM_ADDR** and **EXT_AUTO_BRIGHT** options are available (see below for more details). Once the selection has been made, enter in a name for the file. This file will automatically appear in data/Dump/BG and will automatically be saved as a .BMP file. All the necessary manifest entries are written when saving as well.
+
+At this time, dumping meta-tiles is only supported for Background tiles, not OBJs. OBJs can still take advantage of meta-tiles if dumped manually and if the manifest file is edited by hand. See the [wiki page](https://github.com/shonumi/gbe-plus/wiki/GBE--Manifest-Files) for more info.
 
 # The Advanced Menu & Manifest Files
 
