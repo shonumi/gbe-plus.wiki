@@ -28,8 +28,8 @@ These goals are near-term and serve to get development moving along:
 
 These are goals that really aren't the focus of the project, but need to be done eventually.
 
-- [ ] Once GBE has been integrated, emulate the GB Printer.
-- [ ] Once GBE has been integrated, emulate the GB Serial Link Cable via networking (locally and online).
+- [x] Once GBE has been integrated, emulate the GB Printer.
+- [x] Once GBE has been integrated, emulate the GB Serial Link Cable via networking (locally and online).
 - [ ] Fix public/private members (most things are public when it's not necessary).
 - [x] Once GBE has been integrated, implement Custom Graphics Replacement for the GBC (currently experimental even in GBE).
 - [ ] Write more homebrew hardware tests (Permanent goal...)
